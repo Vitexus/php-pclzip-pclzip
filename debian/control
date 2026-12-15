@@ -10,7 +10,7 @@ Vcs-Browser: https://github.com/Vitexus/php-pclzip-pclzip
 
 Package: php-pclzip-pclzip
 Architecture: all
-Depends: ${misc:Depends}, php-zlib
+Depends: ${misc:Depends}, php-common
 Description: PHP library for creating and extracting ZIP archives
  PclZip offers compression and extraction functions for Zip formatted
  archives, without requiring the PHP zip extension.
