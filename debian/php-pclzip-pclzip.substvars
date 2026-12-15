@@ -1,0 +1,5 @@
+phpcomposer:name=pclzip/pclzip
+phpcomposer:description=A PHP library that offers compression and extraction functions for Zip${Newline}formatted archives
+phpcomposer:Debian-require=php-common
+misc:Depends=
+misc:Pre-Depends=

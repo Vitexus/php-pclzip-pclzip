@@ -1,0 +1,14 @@
+<component type="generic">
+  <id>cz.vitexsoftware.php-pclzip-pclzip</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>LGPL-2.1-or-later</project_license>
+  <name>PclZip</name>
+  <summary>PHP library for creating and extracting ZIP archives</summary>
+  <description>
+    <p>PclZip offers compression and extraction functions for Zip formatted archives, without requiring the PHP zip extension.</p>
+  </description>
+  <developer id="cz.vitexsoftware">
+    <name>Vitex Software</name>
+  </developer>
+  <icon type="stock">package-x-generic</icon>
+</component>

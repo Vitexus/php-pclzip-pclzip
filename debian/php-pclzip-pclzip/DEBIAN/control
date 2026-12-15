@@ -1,0 +1,11 @@
+Package: php-pclzip-pclzip
+Version: 2.8.2-1
+Architecture: all
+Maintainer: Vítězslav Dvořák <vitezslav.dvorak@spojenet.cz>
+Installed-Size: 224
+Depends: php-zlib
+Section: php
+Priority: optional
+Homepage: http://www.phpconcept.net/pclzip
+Description: PHP library for creating and extracting ZIP archives
+ PclZip offers compression and extraction functions for Zip formatted archives, without requiring the PHP zip extension.

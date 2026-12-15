@@ -1,0 +1,3 @@
+pclzip.lib.php usr/share/php/PclZip/
+debian/autoload.php  usr/share/php/PclZip/
+debian/php-pclzip-pclzip.metainfo.xml usr/share/metainfo/
