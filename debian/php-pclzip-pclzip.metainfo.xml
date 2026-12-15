@@ -7,6 +7,7 @@
   <description>
     <p>PclZip offers compression and extraction functions for Zip formatted archives, without requiring the PHP zip extension.</p>
   </description>
+  <url type="homepage">http://www.phpconcept.net/pclzip</url>
   <developer id="cz.vitexsoftware">
     <name>Vitex Software</name>
   </developer>
